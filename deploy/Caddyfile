@@ -117,3 +117,13 @@ admin.{$DOMAIN} {
 		file_server
 	}
 }
+
+# ─────────────────────────────  UNO Shaxmat  ─────────────────────────────
+# Alohida loyiha (uno-chess), shu serverda oʻz konteynerida: u e-dentist
+# tarmogʻiga ulanadi va `uno-chess:3001` nomi bilan koʻrinadi. Socket.IO
+# WebSocket ulanishi reverse_proxy orqali oʻzi oʻtadi
+chess.asadullohe.uz {
+	import xavfsizlik
+	encode gzip zstd
+	reverse_proxy uno-chess:3001
+}
