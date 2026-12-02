@@ -35,7 +35,9 @@ Oflayn ilova (Windows/macOS/Android) 18/09/2026 dan saytda yoʻq — u alohida m
 ## SEO — nima qilingan, nimani saqlash kerak
 
 - `<title>` va `description` da kalit soʻzlar: «stomatologiya klinikasi uchun dastur»,
-  «stomatologiya CRM», «bemorlar kartotekasi», «tish xaritasi», «QR navbat». H1 da ham shu
+  «stomatologiya CRM», «bemorlar kartotekasi», «tish xaritasi», «QR navbat». H1 da ham shu.
+  Uzunlik: sarlavha **65 belgigacha**, tavsif **160 belgigacha** — uzunini Google qirqadi
+  va SEO auditlari xato deb belgilaydi
 - `canonical`, `hreflang` juftligi (`uz` ↔ `ru`, `x-default` → uz) ikkala sahifada va
   `sitemap.xml` da, Open Graph + Twitter card (`og.png` / `og-ru.png`), `theme-color`
 - JSON-LD (`@graph`): Organization · WebSite · SoftwareApplication (featureList, 14 kun bepul
@@ -43,6 +45,17 @@ Oflayn ilova (Windows/macOS/Android) 18/09/2026 dan saytda yoʻq — u alohida m
   oʻzgarsa ikkalasini tuzating
 - Rasmlar: `width/height`, `alt`, `loading="lazy"`; shriftlar `preload`
 - Kabinet va panel `noindex` — qidiruvda faqat landing chiqadi
+
+## AI javoblari (GEO)
+
+- `llms.txt` — AI vositalar uchun qisqa xulosa (inglizcha, oxirida uz/ru). Funksiya,
+  tarif yoki havola oʻzgarsa shu faylni ham tuzating. Unda faqat sahifada yozilgan faktlar
+  turadi — narx sahifada yoʻq, bu yerda ham yoʻq
+- **Cloudflare AI botlarni toʻsishi mumkin.** «Block AI bots» va «Managed robots.txt»
+  yoqilsa, jonli `robots.txt` boshiga Cloudflare oʻz roʻyxatini qoʻshadi, GPTBot,
+  ClaudeBot, PerplexityBot, CCBot esa 403 oladi — bizning fayl oʻzgarmagan boʻlsa ham.
+  Tekshirish: `curl -s -o /dev/null -w '%{http_code}' -A GPTBot/1.1 https://e-dentist.uz/`
+  → `200` boʻlishi kerak
 
 > Bu papka biome tekshiruvidan chetda (`biome.json`): sayt alohida yozilgan va uning
 > uslubi ilova kodiga tegishli emas.

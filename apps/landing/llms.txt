@@ -1,0 +1,52 @@
+# E-Dentist
+
+> E-Dentist (https://e-dentist.uz) is browser-based management software (CRM) for dental clinics and solo
+> dentists in Uzbekistan: patient records, tooth chart, appointment schedule, QR queue, treatment plans,
+> patient feedback, payments, staff and payroll. Interface in Uzbek and Russian. Nothing to install, works on
+> any device. 14-day free trial, no card required.
+
+## Features
+
+- Patient records and visit history; import from Excel by template and export back to Excel
+- Tooth chart (FDI odontogram) with bridges and baby teeth
+- Appointment schedule by doctor; a completed appointment is recorded as a visit with its price
+- QR queue: patients scan a code at the door, a waiting-room screen shows the queue
+- Treatment plans: stages and prices; the patient opens the plan on their phone and gives consent online
+- Patient feedback after each visit via QR, visible only to the clinic owner
+- Payments, debtors, expenses and monthly reports (revenue, expenses, net profit, 12-month chart)
+- Staff accounts with roles: owner, doctor, receptionist, dental technician, observer, assistant
+- Payroll: doctor's percent of collected payments, monthly salary, or both
+- Work orders for dental technicians or an external lab: issued, ready, delivered
+
+## Plans
+
+- Solo dentist: for a doctor working alone; up to 2 assistants, work orders to an external lab; can switch to a
+  clinic later with one button, data stays
+- Clinic: several doctors, unlimited staff; each doctor sees their own patients
+- Both start with a 14-day free trial with all features open. After the trial: monthly subscription, paid via
+  Telegram for now. Data is not deleted when the trial ends
+
+## Data and security
+
+- Each clinic's data is isolated: another clinic cannot see your patients
+- Encrypted connection; inside the clinic, roles decide who sees what
+
+## Links
+
+- [Website, Uzbek](https://e-dentist.uz/)
+- [Website, Russian](https://e-dentist.uz/ru/)
+- [Free trial sign-up](https://cabinet.e-dentist.uz/register)
+- [Clinic cabinet](https://cabinet.e-dentist.uz/)
+- [Support on Telegram](https://t.me/edentist_support_bot)
+
+## Oʻzbekcha
+
+E-Dentist — stomatologiya klinikasi va yakka shifokor uchun brauzerda ishlaydigan dastur (CRM): bemorlar
+kartotekasi, tish xaritasi, qabul jadvali, QR navbat, davolash rejasi, bemor fikrlari, toʻlovlar, xodimlar va
+ish haqi. Oʻrnatish shart emas. 14 kun bepul, karta soʻralmaydi.
+
+## Русский
+
+E-Dentist — программа (CRM) для стоматологической клиники и частного врача, работает в браузере: картотека
+пациентов, зубная карта, расписание, очередь по QR, план лечения, отзывы пациентов, платежи, сотрудники и
+зарплата. Без установки. 14 дней бесплатно, карта не нужна.
